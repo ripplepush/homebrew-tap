@@ -1,28 +1,28 @@
 # Written by Ripple's release workflow; changes here are replaced on the next release.
 class Ripple < Formula
-  desc "Ripple (ripple.do) CLI: send notifications from scripts and read your messages"
+  desc "Send notifications from scripts and read your messages"
   homepage "https://ripple.do/docs/cli"
-  version "0.5.1"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ripplepush/cli/releases/download/v0.5.1/ripple-darwin-arm64.tar.gz"
-      sha256 "66b3258fceefaab790a1ddd0465a42696ed26b8ffa30c4c69f83fb32048c90c3"
+      url "https://github.com/ripplepush/cli/releases/download/v0.6.0/ripple-darwin-arm64.tar.gz"
+      sha256 "b5cb573ee07b06768862f72dd187c8e08bc4e957c3d7934c3b3affbdf1a75388"
     end
     on_intel do
-      url "https://github.com/ripplepush/cli/releases/download/v0.5.1/ripple-darwin-x64.tar.gz"
-      sha256 "32a99db4204d511343ee9c61f07c950b213aeabdda123ce3bd3908695cb50ab7"
+      url "https://github.com/ripplepush/cli/releases/download/v0.6.0/ripple-darwin-x64.tar.gz"
+      sha256 "d0ffd40ee1da1ba1478630971419cf6e9a0b40026c9d685c008769ffd7f7ab55"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ripplepush/cli/releases/download/v0.5.1/ripple-linux-arm64.tar.gz"
-      sha256 "a63c942d77d310413bdf78da1ec2c97c9e1d3099401cdf4071b304db0940aa89"
+      url "https://github.com/ripplepush/cli/releases/download/v0.6.0/ripple-linux-arm64.tar.gz"
+      sha256 "103a86a7102b772bdd7f055daf7cc4a7ba39721b5d5de4bc73bb55443f02a01a"
     end
     on_intel do
-      url "https://github.com/ripplepush/cli/releases/download/v0.5.1/ripple-linux-x64.tar.gz"
-      sha256 "25e015e81933af709caf83ba438afb17da699a3a878c55afc434cbf70fbbda33"
+      url "https://github.com/ripplepush/cli/releases/download/v0.6.0/ripple-linux-x64.tar.gz"
+      sha256 "6328c25d486dcdae191af73451d83bb68c65b2e2d666e82cf75c4106bd2c461f"
     end
   end
 
